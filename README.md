@@ -16,8 +16,9 @@ Everything runs locally via [Ollama](https://ollama.com), using small open-weigh
 
 ## Demo
 
-![SRE Log Triage Agent screenshot]
-![Uploading image.png…]()
+SRE Log Triage Agent screenshot
+<img width="2545" height="1762" alt="image" src="https://github.com/user-attachments/assets/b4c33b0d-f7b6-4ad2-93b3-4ba7ba556d4b" />
+
 
 
 ## Architecture
